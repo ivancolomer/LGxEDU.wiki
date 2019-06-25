@@ -118,6 +118,6 @@ General settings from a game has been added reusing the AddGameFragment. There y
 
 Changed the size of buttons of GameManagerFragment in order make them bigger and be easier to click.
 
-Since photos can't be saved on SQLite because they are too large, a system has been coded in order to save a reference from a photo into the SQLite and save the photo inside External Storage. 
+Since photos can't be saved on SQLite because they are too large, a system has been coded in order to save a reference from a photo into the SQLite and save the photo inside External Storage. We can also share the image with JSON by just converting the Bitmap object to String (Base64). Max image resolution is 300x300 (because larger images would make the json file too big).
 
 
