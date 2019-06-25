@@ -1,15 +1,10 @@
-<ul>
-  <li>[Installation](https://github.com/ivancolomer/LGxEDU/wiki/LiquidGalaxy-on-ChromeBooks-Installation)</li>
-  <li>LiquidGalaxy on ChromeBooks
-    <ul>
-      <li>Installation</li>
-      <li>WorkLog</li>
-    </ul>
-  </li>
-  <li>LGxEDU Android App
-    <ul>
-      <li>Guide</li>
-      <li>WorkLog</li>
-    </ul>
-  </li>
-</ul>
+## 1.- Home
+
+## 2.- LiquidGalaxy on ChromeBooks
+### 2.1. [Introduction](LiquidGalaxy-on-ChromeBooks-Introduction)
+### 2.2. [Installation](LiquidGalaxy-on-ChromeBooks-Installation)
+### 2.3. [WorkLog](LiquidGalaxy-on-ChromeBooks-WorkLog) 
+
+## 2.- LGxEDU Android App
+### 2.1. [Introduction](LGxEDU-App-Introduction)
+### 2.2. [WorkLog](LiquidGalaxy-on-ChromeBooks-WorkLog)
