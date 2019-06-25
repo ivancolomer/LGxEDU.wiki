@@ -90,3 +90,28 @@ On your Chromebook, click Allow when prompted whether you want to allow the debu
 `$ export PATH="$PATH:/home/ivan/Android/Sdk/platform-tools/"`
 
 Where the following after $PATH: is the path to where your Platform Tools from Android SDK is installed.
+
+# Code
+
+Made an abstraction of the code already developed in order to be able to code more kind of games (not only Trivia).
+
+Coded GameManager in order to have a global and shared instance of the game is currently being played or edited. 
+
+Added a fully implemented Trivia's kind of game with it's own PlayActivity and EditActivivity.
+
+Recoded PlayActivity in order to have the different games distributed all around the screen with it's images.
+
+Recoded GoogleBaseActivity (Google Drive API was deprecated). Some fixes till missing in order to move to Google Drive REST API v3.
+
+Fixed some issues with android libraries (deprecated ones) from the old code.
+
+The project was migrated to Android X, all the support libraries were migrated.
+
+Added an image preview of the game, it will be shared between the jsons shared on drive and it will also be saved on external storage device.
+Images from already installed games (from default when app is installed) will be saved into assets. In order to reference those and difference those form games created or imported, the name of the images on JSON will start as “1234_”, and will never be equal to a random string formed by latin letters, so there will not be any confusion.
+
+General settings from a game has been added reusing the AddGameFragment. There you can edit the name and the photo of an already created Game.
+
+Changed the size of buttons of GameManagerFragment in order make them bigger and be easier to click.
+
+
