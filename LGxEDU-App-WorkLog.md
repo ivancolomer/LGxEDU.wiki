@@ -97,11 +97,15 @@ Made an abstraction of the code already developed in order to be able to code mo
 
 Coded GameManager in order to have a global and shared instance of the game is currently being played or edited. 
 
-Added a fully implemented Trivia's kind of game with it's own PlayActivity and EditActivivity.
+Recoded POIs Add Screen in order to make it compatible with the TriviaEditFragment. 
 
 Recoded PlayActivity in order to have the different games distributed all around the screen with it's images.
 
 Recoded GoogleBaseActivity (Google Drive API was deprecated). Some fixes till missing in order to move to Google Drive REST API v3.
+
+Fixed some issues with queries to the SQLite. 
+
+Ported the library expandablerecyclerview from [https://github.com/thoughtbot/expandablerecyclerview](https://github.com/thoughtbot/expandablerecyclerview) because some fixes has been made in order to delete games from the recyclerview.
 
 Fixed some issues with android libraries (deprecated ones) from the old code.
 
