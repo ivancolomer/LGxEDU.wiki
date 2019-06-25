@@ -2,4 +2,4 @@ LiquidGalaxy is a platform  that utilizes a cluster of computers, controllers, a
 
 There is a full guide of the installation: [Installation Guide](LiquidGalaxy-on-ChromeBooks-Installation)
 
-The work-log during the GSoC can be found here: 
+The work-log during the GSoC can be found here: [Work-Log](LiquidGalaxy-on-ChromeBooks-WorkLog)
