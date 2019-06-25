@@ -5,4 +5,4 @@
 ### 2.2. [Work-Log](LiquidGalaxy-on-ChromeBooks-WorkLog) 
 
 ## 2.- [LGxEDU Android App](LGxEDU-App-Introduction)
-### 2.1. [Work-Log](LiquidGalaxy-on-ChromeBooks-WorkLog)
+### 2.1. [Work-Log](LGxEDU-App-WorkLog)
