@@ -1,5 +1,4 @@
-## 1.- Home
-### 2.1. [Introduction](LGxEDU-Introduction)
+## 1.- [Home](home)
 
 ## 2.- LiquidGalaxy on ChromeBooks
 ### 2.1. [Introduction](LiquidGalaxy-on-ChromeBooks-Introduction)
