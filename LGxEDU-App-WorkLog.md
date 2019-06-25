@@ -1,0 +1,92 @@
+# Problems found:
+
+## Drive API from Google has been deprecated, it must be updated / migrated to [https://developers.google.com/drive/api/v3/about-sdk](https://developers.google.com/drive/api/v3/about-sdk)
+
+[https://github.com/gsuitedevs/android-samples/tree/master/drive/deprecation](https://github.com/gsuitedevs/android-samples/tree/master/drive/deprecation)
+
+Now you can access / modify files but you won’t have the support from the Google Drive application (there won’t be a display where you can choose what file to pick, or where to save).
+
+[https://ammar.lanui.online/integrate-google-drive-rest-api-on-android-app-bc4ddbd90820](https://ammar.lanui.online/integrate-google-drive-rest-api-on-android-app-bc4ddbd90820)
+
+Since we can’t access folders from users now, we need to ask google for DRIVE scope instead of DRIVE_FILE scope. We have to searh for a Global Shared Folder...
+[https://developers.google.com/drive/api/v3/search-files](https://developers.google.com/drive/api/v3/search-files)
+[https://developers.google.com/drive/api/v3/about-shareddrives](https://developers.google.com/drive/api/v3/about-shareddrives)
+
+[https://stackoverflow.com/questions/41675630/android-app-drive-api-with-full-drive-access-whats-the-procedure](https://stackoverflow.com/questions/41675630/android-app-drive-api-with-full-drive-access-whats-the-procedure)
+
+[https://github.com/TellH/RecyclerTreeView](https://github.com/TellH/RecyclerTreeView)
+
+[https://stackoverflow.com/questions/44454797/pull-to-refresh-recyclerview-android](https://stackoverflow.com/questions/44454797/pull-to-refresh-recyclerview-android)
+
+[https://steemit.com/utopian-io/@ideba/implement-a-nested-recycler-view-android](https://steemit.com/utopian-io/@ideba/implement-a-nested-recycler-view-android)
+
+Recoded Quiz classes in order to create an abstract class called Game. With this class we will be able to create multiple games by just extending the Game abstract class, and we will be able to code a general abstraction of the mechanism of the game.
+
+## Parameters used by FlyTo command on Google Earth. The following geographical information is required for each access point:
+
+•Longitude (East or West)—Angular distance in degrees relative to Prime Meridian. Values west of Meridian range from –180 to 0 degrees. Values east of Meridian range from 0 to 180 degrees. Default is 0.Coordinates in degrees, minutes, seconds, direction:–Degrees (–180 to 180)–Minutes (0 to 59)–Seconds (00.00 to 59.99)–Direction—East or West (E, W)Decimal format (converted from degrees, minutes, and seconds):–Longitude can range from –179.59.59.99 W to 179.59.59.99 E
+
+•Latitude (North or South)—Angular distance in degrees relative to the Equator. Values south of the Equator range from –90 to 0 degrees. Values north of the Equator range from 0 to 90 degrees. Default is 0.Coordinates in degrees, minutes, seconds, direction:–Degrees (–90 to 90)–Minutes (0 to 59)–Seconds (00.00 to 59.99)–Direction—North or South (N, S)Decimal format (converted from degrees, minutes, and seconds):–Latitude can range from –89.59.59.99 S to 89.59.59.99 N
+
+•Altitude—Height or distance of the access point from the earth’s surface in meters. If not provided, value defaults to 0. Values range from 0 to 99999.
+
+•Tilt—Values range from 0 to 90 degrees (cannot be negative). A tilt value of 0 degrees indicates viewing from directly above the access point. A tilt value of 90 degrees indicates viewing along the horizon. Values range from 0 to 90. The default azimuth angle is 0.
+
+•Range—Distance in meters from the point specified by longitude and latitude to the point where the access point is being viewed (the Look At position)(camera range above sea level). Values range from 0 to 999999.
+
+•Heading—Compass direction in degrees. Default is 0 (North). Values range from 0 to ±180 degrees.
+
+•Altitude Mode—Indicates how the <altitude> specified for the Look At point is interpreted.–Clamped to ground—Ignores the <altitude> specification and places the Look At position on the ground. This is the default.–Relative to ground—Interprets the <altitude> as a value in meters above the ground.–Absolute—Interprets the <altitude> as a value in meters above sea level.
+
+•Extend to ground—Indicates whether or not the access point is attached to a mast.
+
+## Enable ADB Debuggin on ChromeOS over wifi
+
+### ChomeBook must be in developer mode:
+To enable it you must press and hold Volume -, Volume + and Power for 5 seconds.
+After that press volume - and volume + at the same time. A new screen will appear.
+After that select Enable Developer Mode by switching between tabs with volume - and volume+ buttons and power button to select.
+Wait 30seconds after that, the tab will restart automatically
+
+### Enable debugging:
+Go to Settings -> Play Store -> Manage Apps -> About device -> click multiple times on build information in order to enable developers options.
+Go to developers options (screen before), and enable ADB debugging.
+
+### Enable ADB wifi on ChromeBook tab
+Press Ctrl+Alt+T on Chrome to open crosh terminal. Type:
+
+`$ shell `
+
+In order to open the developer terminal. Type:
+
+`$ sudo crossystem dev_boot_signed_only=0`
+
+`$ sudo /usr/libexec/debugd/helpers/dev_features_rootfs_verification`
+
+`$ sudo reboot`
+
+In order to enable disk-write access for the firewall settings changes. After rebooting, type:
+
+`$ sudo /usr/libexec/debugd/helpers/dev_features_ssh`
+
+When the command completes, you can exit out of the shell.
+
+### Enable ADB wifi on ChromeBook tab
+Get the IP address of your Chromebook:
+Click the clock in the bottom-right area of the screen.
+Click the gear icon.
+Click the network type you are connected to (Wi-Fi or Mobile data) then the name of the network.
+Take note of the IP Address.
+Connect to your Chromebook:
+Return to your development machine and use ADB to connect to your Chromebook using its IP address:
+
+`adb connect <ip_address>:22`
+
+If it doesn’t work, write the same command but with port 5555 instead of 22.
+On your Chromebook, click Allow when prompted whether you want to allow the debugger. Your ADB session is established.
+
+### NOTE: If adb is not found in your computer where Android Studio is installed is because you don’t have the PATH added to it. Use: 
+
+`$ export PATH="$PATH:/home/ivan/Android/Sdk/platform-tools/"`
+
+Where the following after $PATH: is the path to where your Platform Tools from Android SDK is installed.
