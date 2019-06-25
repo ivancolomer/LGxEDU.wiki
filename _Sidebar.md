@@ -1,4 +1,4 @@
-## 1.- [Home](home)
+## 1.- [Home]()
 
 ## 2.- LiquidGalaxy on ChromeBooks
 ### 2.1. [Introduction](LiquidGalaxy-on-ChromeBooks-Introduction)
