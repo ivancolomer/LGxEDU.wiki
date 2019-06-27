@@ -109,4 +109,35 @@ We should move back to Crouton or Dual Boot.
 
 # OPTION 2: DUAL BOOT
 
-It's still in development...
+After following the next tutorial: [https://saagarjha.com/blog/2019/03/13/dual-booting-chrome-os-and-elementary-os/](https://saagarjha.com/blog/2019/03/13/dual-booting-chrome-os-and-elementary-os/), there was found the following error: graphics initialization failed. Typing help or enter didn't solve the problem.
+
+# OPTION 3: CROUTON
+
+https://www.howtogeek.com/162120/how-to-install-ubuntu-linux-on-your-chromebook-with-crouton
+
+For installing Crouton in your Chromebook you just have to reach 2 steps:
+
+## Step one: You have to enable the developer mode
+
+To enable developer mode on modern Chromebooks, hold down the Esc and Refresh keys and tap the Power button to enter recovery mode. Older Chromebooks have physical developer switches that you’ll need to toggle instead.
+
+At the recovery screen, press Ctrl+D, agree to the prompt, and you’ll boot into developer mode.
+
+When you switch to developer mode, your Chromebook’s local data will be erased, this process may take about 15 minutes on our system. From now on, whenever you boot your Chromebook, you’ll see a warning screen. You’ll need to press Ctrl+D or wait 30 seconds to continue booting.
+
+First step completed!
+
+## Step Two: Download and Install Crouton
+
+  1. Download `crouton` from this [link](http://goo.gl/fd3zc)
+  2. Open a shell (Ctrl+Alt+T, type `shell` and hit enter) and run
+     `sudo sh ~/Downloads/crouton -t gnome`
+  3. Wait patiently and answer the prompts like a good person.
+  4. Done! You can jump straight to your Gnome session by running
+     `sudo enter-chroot startgnome` or, as a special shortcut, `sudo startgnome`
+  5. Cycle through Chromium OS and your running graphical chroots using
+     Ctrl+Alt+Shift+Back and Ctrl+Alt+Shift+Forward.
+  6. Exit the chroot by logging out of Gnome.
+You have succesfully installed Crouton!
+
+[crouton gnome](https://news.softpedia.com/news/how-to-install-ubuntu-17-04-with-gnome-on-your-chromebook-alongside-chrome-os-516624.shtml)
