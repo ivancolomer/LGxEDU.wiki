@@ -141,3 +141,51 @@ First step completed!
 You have succesfully installed Crouton!
 
 [crouton gnome](https://news.softpedia.com/news/how-to-install-ubuntu-17-04-with-gnome-on-your-chromebook-alongside-chrome-os-516624.shtml)
+
+
+### Configuring Network on Crouton for our LiquidGalaxy instances
+
+Since Chromebooks can have eth0 or wlan0 interfaces (depends on whether device is connected via wifi or via ethernet), a mechanism to create the virtual interface eth0:0 or wlan0:0 should be made in order to be able to connect to the other Chromebooks.
+
+This should be done with the following commands:
+
+sudo apt update && sudo apt upgrade -y
+sudo apt install iptables
+
+sudo tee "/etc/network/interfaces" > /dev/null 2>&1 << EOM
+auto lo
+iface lo inter loopback
+
+auto eth0
+iface eth0 inet dhcp
+
+auto eth0:0
+iface eth0:0 inet static
+address 10.42.$OCTET.$MACHINE_ID
+gateway 0.0.0.0
+netmask 255.255.255.0
+
+
+auto wlan0
+iface wlan0 inet dhcp
+
+auto wlan0:0
+iface wlan0:0 inet static
+address 10.42.$OCTET.$MACHINE_ID
+gateway 0.0.0.0
+netmask 255.255.255.0
+EOM
+
+in personality.sh:
+
+sudo tee "/etc/network/if-up.d/$OCTET-lg_alias" > /dev/null 2>&1 << EOM
+#!/bin/sh
+PATH=/sbin:/bin:/usr/sbin:/usr/bin
+sudo ifconfig \$IFACE:0 10.42.${OCTET}.${MACHINE_ID} netmask 255.255.255.0 up
+if [ "$IFACE" = "eth0" ]; then
+    sudo ifconfig wlan0:0 down
+else
+    sudo ifconfig eth0:0 down
+fi
+EOM
+chmod 0755 /etc/network/if-up.d/$OCTET-lg_alias
