@@ -192,4 +192,8 @@ chmod 0755 /etc/network/if-up.d/$OCTET-lg_alias
 
 Some edits to install.sh have been done...
 
-In order to check the installation again we can use delete-chroot to remove ubuntu and reinstall it.
+In order to check the installation again we can use 
+
+`delete-chroot xenial` 
+
+to remove ubuntu and reinstall it.
