@@ -153,27 +153,12 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install iptables
 
 sudo tee "/etc/network/interfaces" > /dev/null 2>&1 << EOM
-auto lo
-iface lo inter loopback
-
 auto eth0
 iface eth0 inet dhcp
-
-auto eth0:0
-iface eth0:0 inet static
-address 10.42.$OCTET.$MACHINE_ID
-gateway 0.0.0.0
-netmask 255.255.255.0
-
 
 auto wlan0
 iface wlan0 inet dhcp
 
-auto wlan0:0
-iface wlan0:0 inet static
-address 10.42.$OCTET.$MACHINE_ID
-gateway 0.0.0.0
-netmask 255.255.255.0
 EOM
 
 in personality.sh:
@@ -197,6 +182,8 @@ In order to check the installation again we can use
 `delete-chroot xenial` 
 
 to remove ubuntu and reinstall it.
+
+If you have some problems with the screen (colors) after going back to ChromeOS, press Ctrl+Alt+RefreshKey and then Ctrl+Alt+BackKey
 
 ### Learn to talk to Crouton
 
