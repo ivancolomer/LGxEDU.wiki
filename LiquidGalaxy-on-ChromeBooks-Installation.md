@@ -106,7 +106,7 @@ You need to install curl before executing the script with the following command:
 
 Get and execute installation file on the target machine (from any user folder):
 
-`bash <(curl -s -H "Cache-Control: no-cache" https://raw.githubusercontent.com/ivancolomer/lgxedu/master/liquid-galaxy/install.sh)`
+`bash <(curl -s https://raw.githubusercontent.com/ivancolomer/lgxedu/master/liquid-galaxy/install.sh)`
 
 **Master:**
 
