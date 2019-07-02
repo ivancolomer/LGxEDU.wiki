@@ -100,6 +100,10 @@ Tested with:
 
 ## i. Installation script
 
+You need to install curl before executing the script with the following command:
+
+`sudo apt update && sudo apt install curl`
+
 Get and execute installation file on the target machine (from any user folder):
 
 `bash <(curl -s -H "Cache-Control: no-cache" https://raw.githubusercontent.com/ivancolomer/lgxedu/master/liquid-galaxy/install.sh)`
