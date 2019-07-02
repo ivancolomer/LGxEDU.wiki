@@ -71,6 +71,7 @@ sudo startgnome
 ## ii. Switch between Chroot and Chrome OS
 
 To switch between chroot and ChromeOS use `Ctrl+Alt+Shift+Back` and `Ctrl+Alt+Shift+Forward`; or `Alt+Tab` when in same session.
+In some devices, when you switch back to ChromeOS it may cause the display colors to be corrupted. In order to solve it use `Ctrl+Alt+Forward` and `Ctrl+Alt+Back`. This is a known issue and ChromeOS developers are fixing it: [Crouton Issue](https://github.com/dnschneid/crouton/issues/3791) and [Crouton Reddit](https://www.reddit.com/r/Crouton/comments/9dvh5a/switching_back_to_chromeos_inverted_colors/)
 
 
 <a name='shutdown'/>
