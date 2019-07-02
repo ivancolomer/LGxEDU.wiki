@@ -5,14 +5,13 @@
 
 ## Table of Content
 
-1. [Manuals](#manuals)
-2. [Installation](#intallation)
-    1. [Chrome OS Channel](#channel)
-    2. [Developer Mode](#developer_mode) 
-    3. [Chrome Extension](#chrome_extension)
-    4. [Install Crouton](#crouton_install)
+1. [Installation](#intallation)
+    1. [Previous Steps](#previous)
+        1. [Chrome OS Channel](#channel)
+        2. [Developer Mode](#developer_mode) 
+    2. [Install Crouton](#crouton_install)
     5. [Useful Helper Commands](#helper_commands)
-3. [Usage](#usage)
+2. [Usage](#usage)
     1. [Start Crouton](#startup)
     2. [Switch between Chroot and Chrome OS](#toggle) 
     3. [Shutdown Chroot](#shutdown)
@@ -20,30 +19,16 @@
     5. [Delete Options](#delete_options)
     6. [Backup Chroot](#backup_chroot)
     7. [Software Installs](#software_installs)
-4. [Troubleshooting](#troubleshooting)
-    1. [Problem with apt (or apt-get)](#apt-get_broken)
 
 * * *
 
-<a name='manuals'/>
-
-## 1. Manuals
-+  Manuals by Crouton developer David Schneider on GitHub  
-    + [Main Manual](https://github.com/dnschneid/crouton/blob/master/README.md) 
-    + [Cheat Sheet](https://github.com/dnschneid/crouton/wiki/Crouton-Command-Cheat-Sheet) 
-    + [Tricks](https://github.com/dnschneid/crouton/wiki) 
-+ Manuals from Ubuntu site
-    + [Install Ubuntu on Chromebook](https://tutorials.ubuntu.com/tutorial/install-ubuntu-on-chromebook#0)
-+ Various simplified install intros: 
-    + [Install by Whitson Gordon](https://lifehacker.com/how-to-install-linux-on-a-chromebook-and-unlock-its-ful-509039343)
-    + [Install by Chris Hoffman](https://www.howtogeek.com/162120/how-to-install-ubuntu-linux-on-your-chromebook-with-crouton/)
-    + [Manage by Chris Hoffman](https://www.howtogeek.com/210047/how-to-manage-the-crouton-linux-system-on-your-chromebook/)
-    + [Video Tutorial](https://chromeunboxed.com/install-native-apps-on-your-chromebook-with-ubuntu-linux/) by Robby Payne
-+ [What to do after install](http://www.webupd8.org/2013/12/things-to-do-after-installing-ubuntu-on.html) by Andrew
-
 <a name='intallation'/>
 
-## 2. Installation
+## 1. Installation
+
+<a name='previous'/>
+
+### 1.1. Previous Steps
 
 <a name='channel'/>
 
@@ -55,15 +40,13 @@ What Chrome OS channel is running on a Chromebook is not essentail for the Crout
 ### ii. Enable developer mode
 Note this will erase all local data. So back things up first. Instructions for enabling developer mode are [here](https://lifehacker.com/how-to-install-linux-on-a-chromebook-and-unlock-its-ful-509039343), and the details for specific Chromebooks are given [here](https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices).
 
-<a name='chrome_extension'/>
-
-### iii. Install Chrome extension
-
-For better integraton with Chrome OS install [Crouton Integraton extension](https://chrome.google.com/webstore/detail/crouton-integration/gcpneefbbnfalgjniomfjknbcgkbijom). It is needed to run crouton within a Chrome OS session rather than in parallel.
+To enable developer mode on modern Chromebooks, hold down the Esc and Refresh keys and tap the Power button to enter recovery mode. Older Chromebooks have physical developer switches that you’ll need to toggle instead.
+At the recovery screen, press Ctrl+D, agree to the prompt, and you’ll boot into developer mode.
+When you switch to developer mode, your Chromebook’s local data will be erased, this process may take about 15 minutes on our system. From now on, whenever you boot your Chromebook, you’ll see a warning screen. You’ll need to press Ctrl+D or wait 30 seconds to continue booting.
 
 <a name='crouton_install'/>
 
-### iv. Install Crouton
+### 1.2. Install Crouton
 
 1. Download latest Crouton release from here [https://goo.gl/fd3zc](https://goo.gl/fd3zc) which comes form developer's repository [here](https://github.com/dnschneid/crouton/blob/master/README.md). For simplicity leave downloaded `crouton` file in Downloads folder. Note, as of April 2019 there may be changes to this approach due to security updates in Chrome. Here are some [updates](https://chromeunboxed.com/chrome-os-security-updates-break-crouton-heres-the-fix/amp/).
 
