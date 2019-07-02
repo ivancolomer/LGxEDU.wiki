@@ -79,7 +79,7 @@ For better integraton with Chrome OS install [Crouton Integraton extension](http
     sudo sh ~/Downloads/crouton -r xenial -t x11,chrome,xorg,xiwi,keyboard,touch,unity,xfce -e # These are your most current targets; in the past you used unity,xfce,xiwi,keyboard,touch
     ```
 
-<div id='helper_commands'/>
+<a name='helper_commands'/>
 
 ### v. Useful helper commands
 
