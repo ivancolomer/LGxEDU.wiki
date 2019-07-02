@@ -214,5 +214,12 @@ _Notes_
 * To run a chroot in a window you need the [browser integration extension](https://chrome.google.com/webstore/detail/crouton-integration/gcpneefbbnfalgjniomfjknbcgkbijom) and you must install ``-t xiwi``. To run the old fashioned way, you need  ``-t xorg``. To switch between the two, see above. 
 * Once you mount a chroot (see above) you can update and install packages. Stay away from the Ubuntu Software manager, and use the command line. See Ubuntu's [AptGet/Howto](https://help.ubuntu.com/community/AptGet/Howto). 
 
-
 GNOME 2 Application Startup doesn't work well with Crouton. In order to startup the LiquidGalaxy (through startup command) we should press Ctrl+T (to open terminal) and there you will be asked if you want to start the liquidgalaxy.
+
+Added WikiPage of the installation of Crouton and LiquidGalaxy to ChromeBooks devices.
+Modified the display from :0 to :1 (since Crouton uses :1 for their main display).
+Added lg-relaunch command and switched ssh command from root to lg user.
+Checked ip addr over eth0.
+Added ScreenSaver off to initial startup program.
+
+Found a bug: LiquidGalaxies doesn't sync between each other. It seems that ssh installation was fine, sudo iptables -S is fine, ...
