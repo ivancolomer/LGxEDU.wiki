@@ -1,6 +1,6 @@
 # Table of Content
 
-1. [Installation](#intallation)
+1. [Crouton Installation](#intallation)
     1. [Previous Steps](#previous)
         1. [Chrome OS Channel](#channel)
         2. [Developer Mode](#developer_mode) 
@@ -9,7 +9,11 @@
     1. [Start Crouton](#startup)
     2. [Switch between Chroot and Chrome OS](#toggle) 
     3. [Shutdown Chroot](#shutdown)
-
+3. [Liquid Galaxy Installation](#liquid-installation)
+    1. [Installation script](#liquid-installation-script)
+    2. [Optional packages](#liquid-installation-optional) 
+        1. [API](#liquid-installation-optional-api)
+        2. [Full-screen](#liquid-installation-optional-full-screen)
 * * *
 
 <a name='intallation'/>
@@ -80,3 +84,89 @@ In some devices, when you switch back to ChromeOS it may cause the display color
 ## iii. Shutdown Chroot
 
 To shutdown choot, log out or shut down on the Ubuntu side as usual or issue `Ctrl+c` in crosh tab where you started chroot session.
+
+<a name='liquid-installation'/>
+
+# 3. Installation
+
+The installation script (`install.sh`) is intended to be used with Ubuntu GNOME Xenial (16.04). It might not work
+with other distributions.
+
+Tested with:
+
+- Crouton (with Ubuntu 16.04 Xenial GNOME version)
+
+<a name='liquid-installation-script'/>
+
+## i. Installation script
+
+Get and execute installation file on the target machine (from any user folder):
+
+`bash <(curl -s -H "Cache-Control: no-cache" https://raw.githubusercontent.com/ivancolomer/lgxedu/master/liquid-galaxy/install.sh)`
+
+**Master:**
+
+Machine id: the number that identifies your machine (only the number part of the lgX machine name).<br>
+Total machines count: the number of machines running your liquid galaxy.<br>
+Unique number (octet): Unique number that identifies your installation (to avoid conflict with other liquid galaxy installations in your network).
+
+Example filled in form (with a 3 machines setup):<br>
+Machine id: 1<br>
+Total machines count: 3<br>
+Unique number (octet): 42
+
+During the installation you will be asked for a SSH passphrase and its verification, just press `enter` twice.
+
+**Slaves:**
+
+Slaves are asked for additional information, in order to sync with the master.
+
+<b>Do NOT install master before having completed its installation and is up and working!</b> (slaves will connect to master to retrieve configuration files during the installation)
+
+Master IP: master machine IP address: `ifconfig eth0 | grep "inet addr" | awk '{print $2}'`.<br>
+Master local user password: lg user password.
+
+Example filled in form (with a 3 machines setup):<br>
+Machine id: 2<br>
+Master machine IP: 192.168.1.10<br>
+Master local user password: 1234<br>
+Total machines count: 3<br>
+Unique number (octet): 42
+
+Once the slaves installation has completed (including the reboot), you might have to reload master to send them the init signal. `lg-relaunch`
+
+<a name='liquid-installation-optional'/>
+
+## ii. Optional packages
+
+<a name='liquid-installation-optional-api'/>
+
+### a. API
+
+API will enable developers to control the Liquid Galaxy over common protocols, such as AJAX or WebSockets.
+
+For example, it makes it easy to send KML files to display on the Google Earth.
+
+*Although residing in a different repository, it has been built with this Liquid Galaxy installation in mind, and should not require more than a mere installation command.*
+
+See [https://github.com/LiquidGalaxyLAB/liquid-galaxy-api#liquid-galaxy-quickstart](https://github.com/LiquidGalaxyLAB/liquid-galaxy-api#liquid-galaxy-quickstart)
+
+<a name='liquid-installation-optional-full-screen'/>
+
+### b. Full-screen
+
+Liquid Galaxy will by default display Earth's menu bar, which is useful for development but not very good looking for demonstrations.
+
+It is up whether to enable it:
+
+`~/tools/earth-fullscreen.sh && sudo reboot`
+
+Full screen uses another window manager ([Openbox](http://openbox.org/wiki/Main_Page)), which does not share Gnome's display settings. If needed, you can rotate your screens by typing the following:
+
+(Openbox tip: use <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>-></kbd> to move onto the next Workspace, then right click on desktop -> terminal emulator)
+
+`xrandr -o left && echo 'xrandr -o left' > ~/.xprofile`
+
+You can disable it anytime:
+
+`~/tools/revert-earth-fullscreen.sh && sudo reboot`
