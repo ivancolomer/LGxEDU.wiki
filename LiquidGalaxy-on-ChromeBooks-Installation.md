@@ -5,7 +5,6 @@
         1. [Chrome OS Channel](#channel)
         2. [Developer Mode](#developer_mode) 
     2. [Install Crouton](#crouton_install)
-    5. [Useful Helper Commands](#helper_commands)
 2. [Usage](#usage)
     1. [Start Crouton](#startup)
     2. [Switch between Chroot and Chrome OS](#toggle) 
@@ -52,45 +51,6 @@ When you switch to developer mode, your Chromebook’s local data will be erased
     ```sh
     sudo sh ~/Downloads/crouton -r xenial -t gnome
     ```
-
-<a name='helper_commands'/>
-
-## iii. Useful helper commands
-
-Enter chroot from crosh shell
-
-```sh
-sudo enter-chroot
-```
-
-List targets installed in a chroot
-
-```sh
-sudo edit-chroot -al # Execute in Chrome OS after Ctrl+alt+t and then shell
-```
-
-List available linux releases
-
-```sh
-sh ~/Downloads/crouton -r list
-```
-
-List all available targets
-
-```sh
-sh ~/Downloads/crouton -t help
-```
-
-Add target to an existing chroot with `-u` option
-
-```sh
-sudo sh ~/Downloads/crouton -t xiwi -u -n xenial
-```
-
-Location of chroots
-```sh
-ls -al /usr/local/chroots/
-```
 
 <a name='usage'/>
 
