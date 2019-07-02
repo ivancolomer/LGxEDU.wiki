@@ -123,12 +123,13 @@ Slaves are asked for additional information, in order to sync with the master.
 
 <b>Do NOT install master before having completed its installation and is up and working!</b> (slaves will connect to master to retrieve configuration files during the installation)
 
-Master IP: master machine IP address: `ifconfig eth0 | grep "inet addr" | awk '{print $2}'`.<br>
-Master local user password: lg user password.
+Master IP: master machine IP address (via ethernet): `ifconfig eth0 | grep "inet addr" | awk '{print $2}'`.<br>
+Master IP: master machine IP address (via wifi): `ifconfig wlan0 | grep "inet addr" | awk '{print $2}'`.<br>
+Master local user password: `login_password`.
 
 Example filled in form (with a 3 machines setup):<br>
 Machine id: 2<br>
-Master machine IP: 192.168.1.10<br>
+Master machine IP: 192.168.68.95<br>
 Master local user password: 1234<br>
 Total machines count: 3<br>
 Unique number (octet): 42
