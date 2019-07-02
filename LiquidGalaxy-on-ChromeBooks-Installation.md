@@ -123,18 +123,18 @@ Slaves are asked for additional information, in order to sync with the master.
 
 <b>Do NOT install master before having completed its installation and is up and working!</b> (slaves will connect to master to retrieve configuration files during the installation)
 
-Master IP: master machine IP address (via ethernet): `ifconfig eth0 | grep "inet addr" | awk '{print $2}'`.<br>
-Master IP: master machine IP address (via wifi): `ifconfig wlan0 | grep "inet addr" | awk '{print $2}'`.<br>
+Master IP: master machine IP address (via ethernet): <br>`ifconfig eth0 | grep "inet addr" | awk '{print $2}'`.<br>
+Master IP: master machine IP address (via wifi): <br>`ifconfig wlan0 | grep "inet addr" | awk '{print $2}'`.<br>
 Master local user password: `login_password`.
 
 Example filled in form (with a 3 machines setup):<br>
-Machine id: 2<br>
-Master machine IP: 192.168.68.95<br>
-Master local user password: 1234<br>
-Total machines count: 3<br>
-Unique number (octet): 42
+&nbsp;&nbsp;&nbsp;&nbsp;Machine id: 2<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Master machine IP: 192.168.68.95<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Master local user password: 1234<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Total machines count: 3<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Unique number (octet): 42
 
-Once the slaves installation has completed (including the reboot), you might have to reload master to send them the init signal. `lg-relaunch`
+Once the slaves installation has completed (including the reboot), you might have to reload master to send them the init signal. <br>`lg-relaunch`
 
 <a name='liquid-installation-optional'/>
 
