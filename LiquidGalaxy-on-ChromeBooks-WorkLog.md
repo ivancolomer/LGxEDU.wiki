@@ -223,3 +223,5 @@ Checked ip addr over eth0.
 Added ScreenSaver off to initial startup program.
 
 Found a bug: LiquidGalaxies doesn't sync between each other. It seems that ssh installation was fine, sudo iptables -S is fine, ...
+It seems to be drivers.ini. A fix has already been done (added symlink to /opt/google/earth/pro and fixed ip address octet)
+https://www.digitaltrends.com/computing/chrome-caffeine-how-to-disable-chrome-os-sleep-mode/
