@@ -25,7 +25,7 @@
 
 * * *
 
-<div id='manuals'/>
+<a name='manuals'/>
 
 ## 1. Manuals
 +  Manuals by Crouton developer David Schneider on GitHub  
@@ -41,27 +41,27 @@
     + [Video Tutorial](https://chromeunboxed.com/install-native-apps-on-your-chromebook-with-ubuntu-linux/) by Robby Payne
 + [What to do after install](http://www.webupd8.org/2013/12/things-to-do-after-installing-ubuntu-on.html) by Andrew
 
-<div id='intallation'/>
+<a name='intallation'/>
 
 ## 2. Installation
 
-<div id='channel'/>
+<a name='channel'/>
 
 ### i. Check Chrome OS channel
 What Chrome OS channel is running on a Chromebook is not essentail for the Crouton install. However, it can become important later since things may be less stable if the developer channel is running. The Chrome OS channel can be checked and changed as follows: go to settings under Chrome OS (bottom right corner of main screen) -> select menu in the top left corner -> about Chrome OS -> detailed build information -> change channel. The resulting change channel window shows which channel is currently active. For more details see [here](https://www.androidcentral.com/how-switch-your-chromebook-developer-channel).
 
-<div id='developer_mode'/>
+<a name='developer_mode'/>
 
 ### ii. Enable developer mode
 Note this will erase all local data. So back things up first. Instructions for enabling developer mode are [here](https://lifehacker.com/how-to-install-linux-on-a-chromebook-and-unlock-its-ful-509039343), and the details for specific Chromebooks are given [here](https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices).
 
-<div id='chrome_extension'/>
+<a name='chrome_extension'/>
 
 ### iii. Install Chrome extension
 
 For better integraton with Chrome OS install [Crouton Integraton extension](https://chrome.google.com/webstore/detail/crouton-integration/gcpneefbbnfalgjniomfjknbcgkbijom). It is needed to run crouton within a Chrome OS session rather than in parallel.
 
-<div id='crouton_install'/>
+<a name='crouton_install'/>
 
 ### iv. Install Crouton
 
@@ -118,11 +118,11 @@ Location of chroots
 ls -al /usr/local/chroots/
 ```
 
-<div id='usage'/>
+<a name='usage'/>
 
 ## 3. Usage
 
-<div id='startup'/>
+<a name='startup'/>
 
 ### i. Start Crouton
 
@@ -138,20 +138,20 @@ or run in parallel mode
 sudo startxfce4 or startunity # shortcuts for enter-chroot startxfce4
 ```
 
-<div id='toggle'/>
+<a name='toggle'/>
 
 ### ii. Switch between Chroot and Chrome OS
 
 To switch between chroot and ChromeOS use `Ctrl+Alt+Shift+Back` and `Ctrl+Alt+Shift+Forward`; or `Alt+Tab` when in same session.
 
 
-<div id='shutdown'/>
+<a name='shutdown'/>
 
 ### iii. Shutdown Chroot
 
 To shutdown choot, log out or shut down on the Ubuntu side as usual or issue `Ctrl+c` in crosh tab where you started chroot session.
 
-<div id='update_chroot'/>
+<a name='update_chroot'/>
 
 ### iv. Update chroot
 
@@ -167,7 +167,7 @@ Then shutdown Ubuntu and run in crosh shell the following command. This will upd
 sudo sh ~/Downloads/crouton -u -n xenial 
 ```
 
-<div id='delete_options'/>
+<a name='delete_options'/>
 
 ### v. Delete options
 
@@ -180,7 +180,7 @@ sudo delete-chroot <my_chroot>
 # sudo edit-chroot -d <my_choot> # Does the same; delete-chroot is just a shortcut 
 ```
 
-<div id='backup_chroot'/>
+<a name='backup_chroot'/>
 
 ### vi. Backup chroot
 
@@ -201,7 +201,7 @@ If your machine is new or powerwashed, one can use the crouton installer to rest
 sudo sh ~/Downloads/crouton -f mybackup.tar.gz
 ```
 
-<div id='software_installs'/>
+<a name='software_installs'/>
 
 ### vii. Install software within Chroot
 
@@ -211,11 +211,11 @@ Within a Chroot one should update and install software packages via `apt` or `ap
 sudo apt update && sudo apt install <my_software>
 ```
 
-<div id='troubleshooting'/>
+<a name='troubleshooting'/>
 
 ## 4. Troubleshooting
 
-<div id='apt-get_broken'/>
+<a name='apt-get_broken'/>
 
 #### i. Problem with `apt` or `apt-get`
 
