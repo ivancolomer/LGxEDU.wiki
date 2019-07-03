@@ -4,6 +4,7 @@
     1. [Previous Steps](#previous)
         1. [Chrome OS Channel](#channel)
         2. [Developer Mode](#developer_mode) 
+        3. [Optional Keep Awake](#optional_sleep_mode)
     2. [Install Crouton](#crouton_install)
 2. [Usage](#usage)
     1. [Start Crouton](#startup)
@@ -37,6 +38,14 @@ Note this will erase all local data. So back things up first. Instructions for e
 To enable developer mode on modern Chromebooks, hold down the Esc and Refresh keys and tap the Power button to enter recovery mode. Older Chromebooks have physical developer switches that you’ll need to toggle instead.
 At the recovery screen, press Ctrl+D, agree to the prompt, and you’ll boot into developer mode.
 When you switch to developer mode, your Chromebook’s local data will be erased, this process may take about 15 minutes on our system. From now on, whenever you boot your Chromebook, you’ll see a warning screen. You’ll need to press Ctrl+D or wait 30 seconds to continue booting.
+
+<a name='optional_sleep_mode'/>
+
+### c. Optional Keep Awake
+
+Since Crouton is running in parallel with ChromeOS, we might want to install a plugin into Chrome from [here](https://chrome.google.com/webstore/detail/keep-awake/bijihlabcfdnabacffofojgmehjdielb) in order to make ChromeBooks not able to turn into sleep mode when they are inactive. 
+
+The Add-On adds an icon in the upper-right corner of the browser that can be clicked to switch between modes where the screen is kept on (sun icon), the system is prevented from sleeping (sunset), or power-saving settings are left unchanged (moon).
 
 <a name='crouton_install'/>
 
