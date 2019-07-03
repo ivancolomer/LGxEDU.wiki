@@ -66,6 +66,7 @@ The Add-On adds an icon in the upper-right corner of the browser that can be cli
     ```
 
 When they ask you to specify a username for the primary user type: `lg`
+
 Choose the password you want (without whitespaces) and remember it for the following step (installing liquidgalaxy).
 
 <a name='usage'/>
