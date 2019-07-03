@@ -232,3 +232,5 @@ Now there's an error that makes chromebooks with other $OCTET sync to other Liqu
 It might be due to the iptables configuration.
 Found the error in iptables: multiport is not supported by the kernel of the crouton.
 The solution to this bug is just splitting the multiport command on single port commands.
+
+An script has been added to $HOME/bin called ip-reloader.sh that runs in background and check every 3 seconds the connectivity of the device, also that the iptables are configured and some services such us apache2, squid and sshd are active. If something above is not active or not well configured, the script configures it automatically.
