@@ -231,4 +231,4 @@ The bug of the sync not updating was that the symlink was broken.
 Now there's an error that makes chromebooks with other $OCTET sync to other LiquidGalaxies installations.
 It might be due to the iptables configuration.
 Found the error in iptables: multiport is not supported by the kernel of the crouton.
-Finding solution to this...
+The solution to this bug is just splitting the multiport command on single port commands.
