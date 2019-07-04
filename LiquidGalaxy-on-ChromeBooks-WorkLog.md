@@ -241,11 +241,25 @@ Since ChromeBooks enter on sleep mode every x minutes, and I couldn't find a met
 
 The installation of LiquidGalaxy on ChromeBooks is finished!!!
 
-Now, for the game GEOFINDER we need to know the position of the earth. 
+### Now, for the game GEOFINDER we need to know the position of the earth. 
+
 This command is being used to dump the packets sent over the 10.42.OCTET.255 from master.
 *The parameter -vv shows information about the header of the packet.
 *The parameter -c stops the dump at n packets.
-*The parameter -X shows the content of the packet.
+*The parameter -X shows the content of the packet (hex and ascii).
+*The parameter -A shows the content of the packet (only ascii).
 
-`sudo tcpdump host 10.42.31.255 and port 45678 -c 1 -X`
+`sudo tcpdump host 10.42.31.255 and port 45678 -c 1 -A`
+
+We need to cut the text we don't want by using commands from bash.
+
+`sudo tcpdump host 10.42.31.255 and port 45678 -c 1 -A 2>/dev/null | tr ',' '\n' | tail -n 9 | head -n 2`
+
+Note that 31 is the OCTET, if we execute this bash in master, we know the OCTET by doing:
+
+`cat ~/personavars.txt | grep DHCP_OCTET | sed 's/=/\ /g' | awk '{print $2}'`
+
+So to sum up, the script would be:
+
+*** `sudo tcpdump host 10.42.$(cat ~/personavars.txt | grep DHCP_OCTET | sed 's/=/\ /g' | awk '{print $2}').255 and port 45678 -c 1 -A 2>/dev/null | tr ',' '\n' | tail -n 9 | head -n 2`
 
