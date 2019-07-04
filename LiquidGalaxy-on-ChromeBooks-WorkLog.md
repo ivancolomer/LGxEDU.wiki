@@ -263,3 +263,4 @@ So to sum up, the script would be:
 
 `sudo tcpdump host 10.42.$(cat ~/personavars.txt | grep DHCP_OCTET | sed 's/=/\ /g' | awk '{print $2}').255 and port 45678 -c 1 -A 2>/dev/null | tr ',' '\n' | tail -n 9 | head -n 2`
 
+In order to execute that bash command to the master we will need the tcpdump command, and also access to sudo for that command.
