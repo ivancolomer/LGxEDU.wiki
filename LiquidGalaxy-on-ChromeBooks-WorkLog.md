@@ -236,3 +236,5 @@ The solution to this bug is just splitting the multiport command on single port 
 An script has been added to $HOME/bin called ip-reloader.sh that runs in background and check every 3 seconds the connectivity of the device, also that the iptables are configured and some services such us apache2, squid and sshd are active. If something above is not active or not well configured, the script configures it automatically.
 
 Devilspies is used to move the windows of the Google Earth Pro window in order to hide the top bar. Since Google Earth Pro was opened with --fullscreen tag we couldn't move the windows, so we had to remove that. Also, the top bar in chromebooks is 25px height, not 21px. So the generate script in python was modified. 
+
+Since ChromeBooks enter on sleep mode every x minutes, and I couldn't find a method to diable it through gnome settings, some lines has been added into ip-reloader.sh that presses the ESC key from the keyboard every 2 minutes.
