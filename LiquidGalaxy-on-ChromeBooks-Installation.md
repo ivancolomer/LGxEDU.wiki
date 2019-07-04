@@ -177,7 +177,7 @@ Liquid Galaxy will by default display Earth's menu bar, which is useful for deve
 
 It is up whether to enable it:
 
-`~/tools/earth-fullscreen.sh && sudo reboot`
+`~/tools/earth-fullscreen.sh && gnome-session-quit --no-prompt`
 
 Full screen uses another window manager ([Openbox](http://openbox.org/wiki/Main_Page)), which does not share Gnome's display settings. If needed, you can rotate your screens by typing the following:
 
@@ -187,4 +187,4 @@ Full screen uses another window manager ([Openbox](http://openbox.org/wiki/Main_
 
 You can disable it anytime:
 
-`~/tools/revert-earth-fullscreen.sh && sudo reboot`
+`~/tools/revert-earth-fullscreen.sh && gnome-session-quit --no-prompt`
