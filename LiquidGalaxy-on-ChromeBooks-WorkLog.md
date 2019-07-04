@@ -244,6 +244,8 @@ The installation of LiquidGalaxy on ChromeBooks is finished!!!
 Now, for the game GEOFINDER we need to know the position of the earth. 
 This command is being used to dump the packets sent over the 10.42.OCTET.255 from master.
 *The parameter -vv shows information about the header of the packet.
+*The parameter -c stops the dump at n packets.
+*The parameter -X shows the content of the packet.
 
-`sudo tcpdump host 10.42.31.255 -X`
+`sudo tcpdump host 10.42.31.255 and port 45678 -c 1 -X`
 
