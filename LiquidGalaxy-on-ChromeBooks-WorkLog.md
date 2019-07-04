@@ -234,3 +234,5 @@ Found the error in iptables: multiport is not supported by the kernel of the cro
 The solution to this bug is just splitting the multiport command on single port commands.
 
 An script has been added to $HOME/bin called ip-reloader.sh that runs in background and check every 3 seconds the connectivity of the device, also that the iptables are configured and some services such us apache2, squid and sshd are active. If something above is not active or not well configured, the script configures it automatically.
+
+Devilspies is used to move the windows of the Google Earth Pro window in order to hide the top bar. Since Google Earth Pro was opened with --fullscreen tag we couldn't move the windows, so we had to remove that. Also, the top bar in chromebooks is 25px height, not 21px. So the generate script in python was modified. 
