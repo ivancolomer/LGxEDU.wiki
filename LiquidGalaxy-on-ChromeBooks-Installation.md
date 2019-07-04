@@ -35,9 +35,9 @@ What Chrome OS channel is running on a Chromebook is not essentail for the Crout
 ### b. Enable developer mode
 Note this will erase all local data. So back things up first. Instructions for enabling developer mode are [here](https://lifehacker.com/how-to-install-linux-on-a-chromebook-and-unlock-its-ful-509039343), and the details for specific Chromebooks are given [here](https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices).
 
-To enable developer mode on modern Chromebooks, hold down the Esc and Refresh keys and tap the Power button to enter recovery mode. Older Chromebooks have physical developer switches that you’ll need to toggle instead.
-At the recovery screen, press Ctrl+D, agree to the prompt, and you’ll boot into developer mode.
-When you switch to developer mode, your Chromebook’s local data will be erased, this process may take about 15 minutes on our system. From now on, whenever you boot your Chromebook, you’ll see a warning screen. You’ll need to press Ctrl+D or wait 30 seconds to continue booting.
+To enable developer mode on modern Chromebooks, hold down <kbd>ESC</kbd> + <kbd>REFRESH</kbd> + <kbd>POWER_BUTTON</kbd> to enter recovery mode. Older Chromebooks have physical developer switches that you’ll need to toggle instead.
+At the recovery screen, press <kbd>CTRL</kbd> + <kbd>D</kbd>, agree to the prompt, and you’ll boot into developer mode.
+When you switch to developer mode, your Chromebook’s local data will be erased, this process may take about 15 minutes on our system. From now on, whenever you boot your Chromebook, you’ll see a warning screen. You’ll need to press <kbd>CTRL</kbd> + <kbd>D</kbd> or wait 30 seconds to continue booting.
 
 <a name='optional_sleep_mode'/>
 
@@ -53,7 +53,7 @@ The Add-On adds an icon in the upper-right corner of the browser that can be cli
 
 1. Download latest Crouton release from here [https://goo.gl/fd3zc](https://goo.gl/fd3zc) which comes form developer's repository [here](https://github.com/dnschneid/crouton/blob/master/README.md). For simplicity leave downloaded `crouton` file in Downloads folder. Note, as of April 2019 there may be changes to this approach due to security updates in Chrome. Here are some [updates](https://chromeunboxed.com/chrome-os-security-updates-break-crouton-heres-the-fix/amp/).
 
-2. Open in Chrome browser crosh shell with `CTRL + ALT + T` and then type
+2. Open in Chrome browser crosh shell with <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>T</kbd> and then type
 
     ```sh
     shell
@@ -87,7 +87,7 @@ sudo startgnome
 
 ## ii. Switch between Chroot and Chrome OS
 
-To switch between chroot and ChromeOS use `Ctrl+Alt+Shift+Back` and `Ctrl+Alt+Shift+Forward`; or `Alt+Tab` when in same session.
+To switch between chroot and ChromeOS use <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>BACK</kbd> and <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>SHIFT</kbd> + <kbd>FORWARD</kbd>; or <kbd>ALT</kbd> + <kbd>TAB</kbd> when in same session.
 
 In some devices, when you switch back to ChromeOS it may cause the display colors to be corrupted. In order to solve it use `Ctrl+Alt+Forward` and `Ctrl+Alt+Back`. This is a known issue and ChromeOS developers are fixing it: [Crouton Issue](https://github.com/dnschneid/crouton/issues/3791) and [Crouton Reddit](https://www.reddit.com/r/Crouton/comments/9dvh5a/switching_back_to_chromeos_inverted_colors/)
 
@@ -96,7 +96,7 @@ In some devices, when you switch back to ChromeOS it may cause the display color
 
 ## iii. Shutdown Chroot
 
-To shutdown choot, log out or shut down on the Ubuntu side as usual or issue `Ctrl+c` in crosh tab where you started chroot session.
+To shutdown choot, log out or shut down on the Ubuntu side as usual or issue <kbd>CTRL</kbd> + <kbd>C</kbd> in crosh tab where you started chroot session.
 
 <a name='liquid-installation'/>
 
