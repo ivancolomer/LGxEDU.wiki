@@ -126,3 +126,142 @@ Fixed rotation on VisitTask from a POI.
 Added load of SharedPrefs on MainActivity and after exiting from SettingsActivity in order to reload the ConnectionManager.
 Finished the improvements on NavigateActivity. Now the mouse doesn't resets backs to the center each update. This makes the movement more fluid, but also it makes the movement to a limit (the offsets of the screen resolution).
 
+Moved .xlsx to .csv fixing the incompleted ones. The following scripts were done in python:
+
+`import xlrd
+import csv
+import glob, os
+
+def csv_from_excel(dirname):
+
+    for file in os.listdir(dirname):
+        if not file.endswith(".xlsx"):
+            continue
+        print(file + '\n')
+        wb = xlrd.open_workbook(dirname + file)
+        sh = wb.sheet_by_name('Full 1')
+        try:  
+            os.mkdir(dirname + "csv/")
+        except OSError:  
+            pass
+        your_csv_file = open(dirname + "csv/" + file[:-5] + '.csv', 'w')
+        wr = csv.writer(your_csv_file, quoting=csv.QUOTE_ALL)
+
+        for rownum in range(sh.nrows):
+            wr.writerow(sh.row_values(rownum))
+
+        your_csv_file.close()
+
+if __name__ == "__main__":
+    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/')`
+
+`import csv
+import glob, os
+
+def csv_from_excel(dirname):
+
+    for file in os.listdir(dirname):
+        if not file.endswith(".csv"):
+            continue
+        print(file + '\n')
+        
+        try:  
+            os.mkdir(dirname + "csv_new/")
+        except OSError:  
+            pass
+        
+        with open(dirname + file) as csv_file:
+            csv_reader = csv.reader(csv_file, delimiter=',')
+            with open(dirname + "csv_new/" + file, mode='w') as new_file:
+                csv_writer = csv.writer(new_file, delimiter=',', quotechar='"', quoting=csv.QUOTE_MINIMAL)
+                line_count = 0
+                for row in csv_reader:
+                    row = row[:5]
+                    if line_count == 0:
+                        csv_writer.writerow(['id', 'question', 'information', 'poi_name', 'poi_lat', 'poi_lon', 'poi_altitude', 'poi_heading', 'poi_tilt', 'poi_range', 'initial_poi', 'radius'])
+                        line_count += 1
+                    else:
+                        
+                        try:
+                            row = [row[0], row[1], row[2], row[3].split(',')[0].strip(), row[3].split(',')[1].strip(), row[3].split(',')[2].strip(), 0, 0, 0, 0, 'EARTH', 1]
+                            csv_writer.writerow(row)
+                        except Exception:  
+                            print(", ".join(row) + "||" + str(len(row)))
+    
+
+if __name__ == "__main__":
+    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/GEOFINDER/csv/')`
+
+`import csv
+import glob, os
+
+def csv_from_excel(dirname):
+
+    for file in os.listdir(dirname):
+        if not file.endswith(".csv"):
+            continue
+        print(file + '\n')
+        
+        try:  
+            os.mkdir(dirname + "csv_new/")
+        except OSError:  
+            pass
+        
+        with open(dirname + file) as csv_file:
+            csv_reader = csv.reader(csv_file, delimiter=',')
+            with open(dirname + "csv_new/" + file, mode='w') as new_file:
+                csv_writer = csv.writer(new_file, delimiter=',', quotechar='"', quoting=csv.QUOTE_MINIMAL)
+                line_count = 0
+                for row in csv_reader:
+                    row = row[:10]
+                    if line_count == 0:
+                        csv_writer.writerow(['id', 'question', 'information', 'correct_answer', 'initial_poi', 'answer_1', 'answer_2', 'answer_3', 'answer_4', 'poi_name', 'poi_lat', 'poi_lon', 'poi_altitude', 'poi_heading', 'poi_tilt', 'poi_range'])
+                        line_count += 1
+                    else:
+                        
+                        try:
+                            row = [row[0], row[1], row[2], row[3], row[4], row[5], row[6], row[7], row[8], row[9].split(',')[0].strip(), row[9].split(',')[1].strip(), row[9].split(',')[2].strip(), 0, 0, 0, 0]
+                            csv_writer.writerow(row)
+                        except Exception:  
+                            print(", ".join(row) + "||" + str(len(row)))
+
+
+if __name__ == "__main__":
+    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/MILLIONAIRE/csv/')`
+
+`import csv
+import glob, os
+
+def csv_from_excel(dirname):
+
+    for file in os.listdir(dirname):
+        if not file.endswith(".csv"):
+            continue
+        print(file + '\n')
+        
+        try:  
+            os.mkdir(dirname + "csv_new/")
+        except OSError:  
+            pass
+        
+        with open(dirname + file) as csv_file:
+            csv_reader = csv.reader(csv_file, delimiter=',')
+            with open(dirname + "csv_new/" + file, mode='w') as new_file:
+                csv_writer = csv.writer(new_file, delimiter=',', quotechar='"', quoting=csv.QUOTE_MINIMAL)
+                line_count = 0
+                for row in csv_reader:
+                    row = row[:10]
+                    if line_count == 0:
+                        csv_writer.writerow(['id', 'question', 'information', 'correct_answer', 'initial_poi', 'answer_1', 'poi1_name', 'poi1_lat', 'poi1_lon', 'poi1_altitude', 'poi1_heading', 'poi1_tilt', 'poi1_range', 'answer_2', 'poi2_name', 'poi2_lat', 'poi2_lon', 'poi2_altitude', 'poi2_heading', 'poi2_tilt', 'poi2_range', 'answer_3', 'poi3_name', 'poi3_lat', 'poi3_lon', 'poi3_altitude', 'poi3_heading', 'poi3_tilt', 'poi3_range', 'answer_4', 'poi4_name', 'poi4_lat', 'poi4_lon', 'poi4_altitude', 'poi4_heading', 'poi4_tilt', 'poi4_range'])
+                        line_count += 1
+                    else:
+                        
+                        try:
+                            row = [row[0], row[1], row[2], row[3], row[4], row[5].split(',')[0].strip(), row[5].split(',')[0].strip(), row[5].split(',')[1].strip(), row[5].split(',')[2].strip(), 0, 0, 0, 0, row[6].split(',')[0].strip(), row[6].split(',')[0].strip(), row[6].split(',')[1].strip(), row[6].split(',')[2].strip(), 0, 0, 0, 0, row[7].split(',')[0].strip(), row[7].split(',')[0].strip(), row[7].split(',')[1].strip(), row[7].split(',')[2].strip(), 0, 0, 0, 0, row[8].split(',')[0].strip(), row[8].split(',')[0].strip(), row[8].split(',')[1].strip(), row[8].split(',')[2].strip(), 0, 0, 0, 0]
+                            csv_writer.writerow(row)
+                        except Exception:  
+                            print(", ".join(row) + "||" + str(len(row)))
+
+
+if __name__ == "__main__":
+    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/csv/')`
