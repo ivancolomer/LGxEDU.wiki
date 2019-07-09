@@ -260,3 +260,13 @@ def csv_from_excel(dirname):
 if __name__ == "__main__":
     csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/csv/')
 ```
+
+** Adding GoogleDrive Rest v3 API to the application
+
+In order to know if a file has been already uploaded to the drive or not, a new column named google_drive_file_id has been added into the table game (of sqlite). In this column, whenever a file is uploaded to GoogleDrive it will be updated with the fileId from Google Drive. So we will know if a file is uploaded, and if so, which is the fileId to query in order to get the content from Google Drive. 
+
+The GoogleDriveActivity has been added into LGPCAdminActivity since ManageGamesFragment is inside this activity.
+
+The AsyncTasks to create, delete, update games has been removed since doing a query to sqlite that modifies just 1 row is not a hard task and can be run on the UI Thread.
+
+NOTE: Google Drive API takes times to fetch files, so it should be moved to AsyncTasks.
