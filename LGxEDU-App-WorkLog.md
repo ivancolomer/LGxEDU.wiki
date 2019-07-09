@@ -261,7 +261,7 @@ if __name__ == "__main__":
     csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/csv/')
 ```
 
-** Adding GoogleDrive Rest v3 API to the application
+## Adding GoogleDrive Rest v3 API to the application
 
 In order to know if a file has been already uploaded to the drive or not, a new column named google_drive_file_id has been added into the table game (of sqlite). In this column, whenever a file is uploaded to GoogleDrive it will be updated with the fileId from Google Drive. So we will know if a file is uploaded, and if so, which is the fileId to query in order to get the content from Google Drive. 
 
