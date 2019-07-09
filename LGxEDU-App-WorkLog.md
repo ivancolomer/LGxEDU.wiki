@@ -221,6 +221,7 @@ if __name__ == "__main__":
 import glob, os
 
 def csv_from_excel(dirname):
+
     for file in os.listdir(dirname):
         if not file.endswith(".csv"):
             continue
@@ -229,6 +230,7 @@ def csv_from_excel(dirname):
             os.mkdir(dirname + "csv_new/")
         except OSError:  
             pass
+
         with open(dirname + file) as csv_file:
             csv_reader = csv.reader(csv_file, delimiter=',')
             with open(dirname + "csv_new/" + file, mode='w') as new_file:
@@ -245,5 +247,6 @@ def csv_from_excel(dirname):
                             csv_writer.writerow(row)
                         except Exception:  
                             print(", ".join(row) + "||" + str(len(row)))
+
 if __name__ == "__main__":
     csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/csv/')`
