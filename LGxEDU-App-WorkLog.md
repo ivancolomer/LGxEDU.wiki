@@ -262,6 +262,5 @@ def csv_from_excel(dirname):
                         except Exception:  
                             print(", ".join(row) + "||" + str(len(row)))
 
-
 if __name__ == "__main__":
     csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/csv/')`
