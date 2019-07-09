@@ -159,17 +159,14 @@ if __name__ == "__main__":
 import glob, os
 
 def csv_from_excel(dirname):
-
     for file in os.listdir(dirname):
         if not file.endswith(".csv"):
             continue
         print(file + '\n')
-        
         try:  
             os.mkdir(dirname + "csv_new/")
         except OSError:  
             pass
-        
         with open(dirname + file) as csv_file:
             csv_reader = csv.reader(csv_file, delimiter=',')
             with open(dirname + "csv_new/" + file, mode='w') as new_file:
@@ -181,14 +178,11 @@ def csv_from_excel(dirname):
                         csv_writer.writerow(['id', 'question', 'information', 'poi_name', 'poi_lat', 'poi_lon', 'poi_altitude', 'poi_heading', 'poi_tilt', 'poi_range', 'initial_poi', 'radius'])
                         line_count += 1
                     else:
-                        
                         try:
                             row = [row[0], row[1], row[2], row[3].split(',')[0].strip(), row[3].split(',')[1].strip(), row[3].split(',')[2].strip(), 0, 0, 0, 0, 'EARTH', 1]
                             csv_writer.writerow(row)
                         except Exception:  
                             print(", ".join(row) + "||" + str(len(row)))
-    
-
 if __name__ == "__main__":
     csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/GEOFINDER/csv/')`
 
@@ -196,17 +190,14 @@ if __name__ == "__main__":
 import glob, os
 
 def csv_from_excel(dirname):
-
     for file in os.listdir(dirname):
         if not file.endswith(".csv"):
             continue
         print(file + '\n')
-        
         try:  
             os.mkdir(dirname + "csv_new/")
         except OSError:  
             pass
-        
         with open(dirname + file) as csv_file:
             csv_reader = csv.reader(csv_file, delimiter=',')
             with open(dirname + "csv_new/" + file, mode='w') as new_file:
@@ -218,14 +209,11 @@ def csv_from_excel(dirname):
                         csv_writer.writerow(['id', 'question', 'information', 'correct_answer', 'initial_poi', 'answer_1', 'answer_2', 'answer_3', 'answer_4', 'poi_name', 'poi_lat', 'poi_lon', 'poi_altitude', 'poi_heading', 'poi_tilt', 'poi_range'])
                         line_count += 1
                     else:
-                        
                         try:
                             row = [row[0], row[1], row[2], row[3], row[4], row[5], row[6], row[7], row[8], row[9].split(',')[0].strip(), row[9].split(',')[1].strip(), row[9].split(',')[2].strip(), 0, 0, 0, 0]
                             csv_writer.writerow(row)
                         except Exception:  
                             print(", ".join(row) + "||" + str(len(row)))
-
-
 if __name__ == "__main__":
     csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/MILLIONAIRE/csv/')`
 
@@ -233,17 +221,14 @@ if __name__ == "__main__":
 import glob, os
 
 def csv_from_excel(dirname):
-
     for file in os.listdir(dirname):
         if not file.endswith(".csv"):
             continue
         print(file + '\n')
-        
         try:  
             os.mkdir(dirname + "csv_new/")
         except OSError:  
             pass
-        
         with open(dirname + file) as csv_file:
             csv_reader = csv.reader(csv_file, delimiter=',')
             with open(dirname + "csv_new/" + file, mode='w') as new_file:
@@ -255,12 +240,10 @@ def csv_from_excel(dirname):
                         csv_writer.writerow(['id', 'question', 'information', 'correct_answer', 'initial_poi', 'answer_1', 'poi1_name', 'poi1_lat', 'poi1_lon', 'poi1_altitude', 'poi1_heading', 'poi1_tilt', 'poi1_range', 'answer_2', 'poi2_name', 'poi2_lat', 'poi2_lon', 'poi2_altitude', 'poi2_heading', 'poi2_tilt', 'poi2_range', 'answer_3', 'poi3_name', 'poi3_lat', 'poi3_lon', 'poi3_altitude', 'poi3_heading', 'poi3_tilt', 'poi3_range', 'answer_4', 'poi4_name', 'poi4_lat', 'poi4_lon', 'poi4_altitude', 'poi4_heading', 'poi4_tilt', 'poi4_range'])
                         line_count += 1
                     else:
-                        
                         try:
                             row = [row[0], row[1], row[2], row[3], row[4], row[5].split(',')[0].strip(), row[5].split(',')[0].strip(), row[5].split(',')[1].strip(), row[5].split(',')[2].strip(), 0, 0, 0, 0, row[6].split(',')[0].strip(), row[6].split(',')[0].strip(), row[6].split(',')[1].strip(), row[6].split(',')[2].strip(), 0, 0, 0, 0, row[7].split(',')[0].strip(), row[7].split(',')[0].strip(), row[7].split(',')[1].strip(), row[7].split(',')[2].strip(), 0, 0, 0, 0, row[8].split(',')[0].strip(), row[8].split(',')[0].strip(), row[8].split(',')[1].strip(), row[8].split(',')[2].strip(), 0, 0, 0, 0]
                             csv_writer.writerow(row)
                         except Exception:  
                             print(", ".join(row) + "||" + str(len(row)))
-
 if __name__ == "__main__":
     csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/csv/')`
