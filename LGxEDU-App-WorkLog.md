@@ -128,7 +128,8 @@ Finished the improvements on NavigateActivity. Now the mouse doesn't resets back
 
 Moved .xlsx to .csv fixing the incompleted ones. The following scripts were done in python:
 
-`import xlrd
+```python
+import xlrd
 import csv
 import glob, os
 
@@ -153,9 +154,11 @@ def csv_from_excel(dirname):
         your_csv_file.close()
 
 if __name__ == "__main__":
-    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/')`
+    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/')
+```
 
-`import csv
+```python
+import csv
 import glob, os
 
 def csv_from_excel(dirname):
@@ -183,10 +186,13 @@ def csv_from_excel(dirname):
                             csv_writer.writerow(row)
                         except Exception:  
                             print(", ".join(row) + "||" + str(len(row)))
-if __name__ == "__main__":
-    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/GEOFINDER/csv/')`
 
-`import csv
+if __name__ == "__main__":
+    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/GEOFINDER/csv/')
+```
+
+```python
+import csv
 import glob, os
 
 def csv_from_excel(dirname):
@@ -214,10 +220,13 @@ def csv_from_excel(dirname):
                             csv_writer.writerow(row)
                         except Exception:  
                             print(", ".join(row) + "||" + str(len(row)))
-if __name__ == "__main__":
-    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/MILLIONAIRE/csv/')`
 
-`import csv
+if __name__ == "__main__":
+    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/MILLIONAIRE/csv/')
+```
+
+```python
+import csv
 import glob, os
 
 def csv_from_excel(dirname):
@@ -247,5 +256,7 @@ def csv_from_excel(dirname):
                             csv_writer.writerow(row)
                         except Exception:  
                             print(", ".join(row) + "||" + str(len(row)))
+
 if __name__ == "__main__":
-    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/csv/')`
+    csv_from_excel(os.path.dirname(os.path.realpath(__file__)) + '/TRIVIA/csv/')
+```
