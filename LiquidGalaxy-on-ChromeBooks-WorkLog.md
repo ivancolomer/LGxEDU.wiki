@@ -264,3 +264,5 @@ So to sum up, the script would be:
 `sudo tcpdump host 10.42.$(cat ~/personavars.txt | grep DHCP_OCTET | sed 's/=/\ /g' | awk '{print $2}').255 and port 45678 -c 1 -A 2>/dev/null | tr ',' '\n' | tail -n 9 | head -n 2`
 
 In order to execute that bash command to the master we will need the tcpdump command, and also access to sudo for that command.
+
+Added into the installation script and the subroutine (ip-reloader.sh) a way of creating a virtual input device that simulated an spacenavigator device. You can then write inputs to the symlink /dev/input/spacenavigator that points to the virtual input device. More information about this here: [https://github.com/ivancolomer/LGxEDU/tree/master/liquid-galaxy/input_event](https://github.com/ivancolomer/LGxEDU/tree/master/liquid-galaxy/input_event)
