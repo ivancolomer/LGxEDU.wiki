@@ -125,8 +125,9 @@ Changed colors red and green to Material Colors.
 Fixed rotation on VisitTask from a POI.
 Added load of SharedPrefs on MainActivity and after exiting from SettingsActivity in order to reload the ConnectionManager.
 Finished the improvements on NavigateActivity. Now the mouse doesn't resets backs to the center each update. This makes the movement more fluid, but also it makes the movement to a limit (the offsets of the screen resolution).
+Hidden the API_KEY from android manifest to gradle.properties
 
-Moved .xlsx to .csv fixing the incompleted ones. The following scripts were done in python:
+## Moved .xlsx to .csv fixing the incompleted ones. The following scripts were done in python:
 
 ```python
 import xlrd
@@ -269,4 +270,9 @@ The GoogleDriveActivity has been added into LGPCAdminActivity since ManageGamesF
 
 The AsyncTasks to create, delete, update games has been removed since doing a query to sqlite that modifies just 1 row is not a hard task and can be run on the UI Thread.
 
-NOTE: Google Drive API takes times to fetch files, so it should be moved to AsyncTasks.
+NOTE: Google Drive API takes times to fetch files, so it should be moved to AsyncTasks. (DONE)
+
+Added a creation of a permission to liquidgalaxylab@gmail.com in order to share (only read) the document you upload to your drive.
+
+There's no way of fetching the files from a public shared folder of drive through Drive Rest API v3 since this API only let's you manage the files the app creates.
+Maybe one soultion could be to download the public shared folder as a .zip from GoogleDrive through the android browser...
