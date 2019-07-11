@@ -146,11 +146,12 @@ Slaves are asked for additional information, in order to sync with the master.
 
 Master IP: master machine IP address (via ethernet): 
 ```bash 
-ifconfig eth0 | grep "inet addr" | awk '{print $2}'```.
+ifconfig eth0 | grep "inet addr" | awk '{print $2}'
+```
 Master IP: master machine IP address (via wifi): 
 ```bash
 ifconfig wlan0 | grep "inet addr" | awk '{print $2}'
-```.
+```
 Master local user password: `login_password`.
 
 Example filled in form (with a 3 machines setup):<br>
