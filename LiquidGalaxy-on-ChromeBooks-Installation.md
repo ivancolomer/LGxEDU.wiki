@@ -115,11 +115,15 @@ Tested with:
 
 You need to install curl before executing the script with the following command:
 
-`sudo apt update && sudo apt install curl`
+```bash
+sudo apt update && sudo apt install curl
+```
 
 Get and execute installation file on the target machine (from any user folder):
 
-`bash <(curl -s https://raw.githubusercontent.com/ivancolomer/lgxedu/master/liquid-galaxy/install.sh)`
+```bash
+bash <(curl -s https://raw.githubusercontent.com/ivancolomer/lgxedu/master/liquid-galaxy/install.sh)
+```
 
 **Master:**
 
@@ -177,14 +181,20 @@ Liquid Galaxy will by default display Earth's menu bar, which is useful for deve
 
 It is up whether to enable it:
 
-`~/tools/earth-fullscreen.sh && gnome-session-quit --no-prompt`
+```bash 
+~/tools/earth-fullscreen.sh && gnome-session-quit --no-prompt
+```
 
 Full screen uses another window manager ([Openbox](http://openbox.org/wiki/Main_Page)), which does not share Gnome's display settings. If needed, you can rotate your screens by typing the following:
 
 (Openbox tip: use <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>-></kbd> to move onto the next Workspace, then right click on desktop -> terminal emulator)
 
-`xrandr -o left && echo 'xrandr -o left' > ~/.xprofile`
+```bash 
+xrandr -o left && echo 'xrandr -o left' > ~/.xprofile
+```
 
 You can disable it anytime:
 
-`~/tools/revert-earth-fullscreen.sh && gnome-session-quit --no-prompt`
+```bash
+~/tools/revert-earth-fullscreen.sh && gnome-session-quit --no-prompt
+```
