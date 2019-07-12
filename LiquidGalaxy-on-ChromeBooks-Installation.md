@@ -199,6 +199,11 @@ Full screen uses another window manager ([Openbox](http://openbox.org/wiki/Main_
 xrandr -o left && echo 'xrandr -o left' > ~/.xprofile
 ```
 
+To turn off screensaver:
+```bash 
+xset s off;xset -dpms;xset s noblank && echo 'xset s off;xset -dpms;xset s noblank' > ~/.xprofile
+```
+
 You can disable it anytime:
 
 ```bash
