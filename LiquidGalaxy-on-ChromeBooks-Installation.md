@@ -190,9 +190,15 @@ It is up whether to enable it:
 ```bash 
 ~/tools/earth-fullscreen.sh && gnome-session-quit --no-prompt
 ```
+You can disable it anytime:
 
-Full screen uses another window manager ([Openbox](http://openbox.org/wiki/Main_Page)), which does not share Gnome's display settings. If needed, you can rotate your screens by typing the following:
+```bash
+~/tools/revert-earth-fullscreen.sh && gnome-session-quit --no-prompt
+```
 
+Full screen uses another window manager ([Openbox](http://openbox.org/wiki/Main_Page)), which does not share Gnome's display settings. 
+
+If needed, you can rotate your screens by typing the following:
 (Openbox tip: use <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>-></kbd> to move onto the next Workspace, then right click on desktop -> terminal emulator)
 
 ```bash 
@@ -202,10 +208,4 @@ xrandr -o left && echo 'xrandr -o left' > ~/.xprofile
 To turn off screensaver:
 ```bash 
 xset s off;xset -dpms;xset s noblank && echo 'xset s off;xset -dpms;xset s noblank' > ~/.xprofile
-```
-
-You can disable it anytime:
-
-```bash
-~/tools/revert-earth-fullscreen.sh && gnome-session-quit --no-prompt
 ```
