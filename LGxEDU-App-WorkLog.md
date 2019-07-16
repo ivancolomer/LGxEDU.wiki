@@ -276,3 +276,9 @@ Added a creation of a permission to liquidgalaxylab@gmail.com in order to share 
 
 There's no way of fetching the files from a public shared folder of drive through Drive Rest API v3 since this API only let's you manage the files the app creates.
 Maybe one soultion could be to download the public shared folder as a .zip from GoogleDrive through the android browser...
+
+Since AlertDialog fragments are not considered part of the Material UI, some changes have been made in order to port AlertDialog to MaterialAlertDialog. 
+
+The player choose Activity for Multipplayer Games has been finished.
+
+Since all icons were in .png because the app was ported from a previous one made 2 years ago, all the icons have been migrated to vector images. They are used for any kind of dpi screen. Some of the icons were white in .png and a fix had to be made in order to preserve the white color on .svg icons (tint).
