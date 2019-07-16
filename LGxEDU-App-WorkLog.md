@@ -282,3 +282,6 @@ Since AlertDialog fragments are not considered part of the Material UI, some cha
 The player choose Activity for Multipplayer Games has been finished.
 
 Since all icons were in .png because the app was ported from a previous one made 2 years ago, all the icons have been migrated to vector images. They are used for any kind of dpi screen. Some of the icons were white in .png and a fix had to be made in order to preserve the white color on .svg icons (tint).
+
+Android API 19 have problems when showing .svg drawables, so it needs to use AndroidX support library (AppCompat). 
+Some ports have been done in order to fix the issue. But there are some left to do yet.
