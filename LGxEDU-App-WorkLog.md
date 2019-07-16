@@ -285,3 +285,13 @@ Since all icons were in .png because the app was ported from a previous one made
 
 Android API 19 have problems when showing .svg drawables, so it needs to use AndroidX support library (AppCompat). 
 Some ports have been done in order to fix the issue. But there are some left to do yet.
+
+A bug found when building the project that prevented gradle from compiling the resources of the project. 
+"Android resource compilation failed"
+To solve it you must add into gradle.properties:
+
+MyAwesomeApp_ApiKey="your-api-key-used-for-google-maps-api"
+android.useAndroidX=true
+android.enableJetifier=true
+
+
