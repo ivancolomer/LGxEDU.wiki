@@ -295,3 +295,4 @@ android.useAndroidX=true
 android.enableJetifier=true
 
 After fixing all the incompatibilities, .xml(s) don't inflate on <21 API Level. I'm still checking documentation...
+The problem was that drawables didn't have to be on anydpi folder, they had to be on drawables "normal" folder. 
