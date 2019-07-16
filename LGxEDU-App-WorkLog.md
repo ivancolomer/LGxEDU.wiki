@@ -294,4 +294,4 @@ MyAwesomeApp_ApiKey="your-api-key-used-for-google-maps-api"
 android.useAndroidX=true
 android.enableJetifier=true
 
-
+After fixing all the incompatibilities, .xml(s) don't inflate on <21 API Level. I'm still checking documentation...
