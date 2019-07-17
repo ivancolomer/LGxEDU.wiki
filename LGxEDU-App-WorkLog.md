@@ -296,3 +296,13 @@ android.enableJetifier=true
 
 After fixing all the incompatibilities, .xml(s) don't inflate on <21 API Level. I'm still checking documentation...
 The problem was that drawables didn't have to be on anydpi folder, they had to be on drawables "normal" folder. 
+
+Drag and Drop has been implemented in order to make players be able to choose different answer to the same question.
+
+Since I'm using dpi's all around the project without taking care of the different screen sizes (xhdpi, mdpi, ...) the screens are visualized different from tablet to tablet (depending on the density of dpis). In order to fix this there are two ways:
+    1- Use CoordinatorLayout: the views are located with reference to other views, so they maintain the same aspect.
+    2- Use different dpi's with an scale of 3:4:6:8:12:16 for the different screen sizes. 
+More info here: [https://developer.android.com/training/multiscreen/screendensities.html#TaskUseDP](https://developer.android.com/training/multiscreen/screendensities.html#TaskUseDP) and here [https://stackoverflow.com/questions/28507609/image-resolution-for-mdpi-hdpi-xhdpi-and-xxhdpi](https://stackoverflow.com/questions/28507609/image-resolution-for-mdpi-hdpi-xhdpi-and-xxhdpi)
+
+To solve the problem I'll choose the 2nd way and I will use this library that already do the multiplications for you:
+[https://github.com/intuit/sdp](https://github.com/intuit/sdp)
