@@ -268,3 +268,5 @@ In order to execute that bash command to the master we will need the tcpdump com
 Added into the installation script and the subroutine (ip-reloader.sh) a way of creating a virtual input device that simulated an spacenavigator device. You can then write inputs to the symlink /dev/input/spacenavigator that points to the virtual input device. More information about this here: [https://github.com/ivancolomer/LGxEDU/tree/master/liquid-galaxy/input_event](https://github.com/ivancolomer/LGxEDU/tree/master/liquid-galaxy/input_event)
 
 Added that when SpaceNavigator disconnects a symlink is created to point to VirtualSpaceNavigator automatically.
+
+Added VirtualSpaceNavigator into LiquidGalaxy general installation in order to make Eric's API work there.
