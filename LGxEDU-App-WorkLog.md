@@ -308,10 +308,18 @@ To solve the problem I'll choose the 2nd way and I will use this library that al
 [https://github.com/intuit/sdp](https://github.com/intuit/sdp)
 
 Added all the wrong answers into AlertDialog that shows the correct answers when checking page of Trivia Multiplayer.
+
 Added images at the corner left of every textview of the answer title that indicates whether the answer is right or wrong when a question is answered.
+
 Moved POIS & Tours button from NavigationActivity to the MainActivity as another MaterialButton.
+
 Ported NavigationActivity to Fragment in order to be able to use it on other activities (such as GoeFinder games ;)).
+
 Added EditGame page to GeoFinder game.
+
 Added classes GeoFinder and GeoFinderQuestion needed to make GeoFinder game work (they contains the data and are able to exoport / import it to JSON).
+
 Added the firsts steps to make GeoFinder game work.
+
 Modified ConnectionManager.java so that now you can pass a callback function that will be executed on UIThread which has one parameter: String response. This parameter returns the response from the execution of the bash command into the master (via ssh). THIS is really needed to be able to get the LAT, LON coords from the master in order to calculate whether the answer was right or not from GEOFinder game.
+
