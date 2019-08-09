@@ -270,3 +270,10 @@ Added into the installation script and the subroutine (ip-reloader.sh) a way of 
 Added that when SpaceNavigator disconnects a symlink is created to point to VirtualSpaceNavigator automatically.
 
 Added VirtualSpaceNavigator into LiquidGalaxy general installation in order to make Eric's API work there.
+
+Added symlink to virtual SpaceNavgiator when real SpaceNavigator disconnects.
+
+Opened ports 8112 (Eric's API) and 8113 (Sreyas)
+
+There was an error with locales (languages) for Crouton ChromeBooks and it should have been fixed by setting locales on startup.
+
