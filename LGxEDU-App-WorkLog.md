@@ -323,3 +323,38 @@ Added the firsts steps to make GeoFinder game work.
 
 Modified ConnectionManager.java so that now you can pass a callback function that will be executed on UIThread which has one parameter: String response. This parameter returns the response from the execution of the bash command into the master (via ssh). THIS is really needed to be able to get the LAT, LON coords from the master in order to calculate whether the answer was right or not from GEOFinder game.
 
+Added some configurations in order to make JSCH and MaterialDesign components work on .apk shrinked.
+
+There was a bug when the first finger was removed from the screen before the second finger that caused the mouse move fast to where the second finger position is. It has already been fixed. Also I have fixed a bug that was caused when you started moving the earth and the mouse initial position wasn't on the center of the screen.
+
+There was some errors with Adaptative Icon for the application Icon. It has already been fixed.
+
+There was a bug with tours where the initial POI was skipped from the tour on the first loop. It's fixed now.
+
+I've implemented a WebHook on the app (using NanoHttp library) in order to be able to comunicate with the Eric's Asisstant API.
+
+I've fixed some errors when sending http requests to Eric's API (headers problems, and content bugs).
+
+Trivia Games made by the students at the lab had some mistakes and they have been fixed.
+
+Added all the trivia games and made a variation of the trivia game where you can place a Flag of a Country in the title question.
+
+Some games had range to 0, and since this will make the Google Earth zoom a lot it has been modified to a greater value to prevent Google Earth from zooming too much.
+
+Added 40 GeoFinder games into the .sql file from assets. Fixed ranges and areas from each one of the questions of GeoFinder.
+
+Added Logo and kml to webserver in order to place the application Logo to left screen of the liquidgalaxy.
+
+Added new settings rows to be able to modify the settings of the Eric's API (IP and port).
+
+Fully added Google Drive share games using Rest API v3 by adding to permissions view list of the file the liquidgalaxylab account. Also I've enabled a way of sharing content by sending the .json file through installed apps like Gmail, Google Drive, Bluetooth among others.
+
+Added for every game in the .sql (initial games installed) a photo.
+
+When sharing to LiquidGalaxyLAB account the file it didn't show the name of the file correctly (it was Untitled.json). This bug has been fixed.
+
+On FragmentEditQuestion, when you wanted to edit a POI you had to write all the values again (create a new POI from start). Since you want to edit the POI instead, this feature has been changed. Also the range of the GoogleMaps API has been set if the POI had one and now you can see the zoom-like you would see on a real LiquidGalaxy installation.
+
+Added Millionaire Game. This game have a initial amount of points set to 1000. Players will have to distribute the points to the answers according to what they think it's the best choice. The puprose is to finish the game with the greatest quantity of points. For distributing the points there are VerticalSeekBars below each answer so players will have to drag up the bar to increase the number of points to the answer. 
+
+
