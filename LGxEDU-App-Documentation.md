@@ -38,4 +38,6 @@ If you want to import a file from the LiquidGalaxyLAB repository you should foll
 
 ## Use Google Assistant to play games with your voice
 
+Not done yet...
+
 
