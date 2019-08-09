@@ -18,6 +18,10 @@ In order to configure properly the application to make it work with a LiquidGala
 3. Once you are in the Administration Tools page, go to Settings Page (button on the top-right corner).
 4. There you will find a bunch of settings. For LiquidGalaxy settings you will have to modify all the settings that start with KML-API with the correct values. Make sure that if you LiquidGalaxy installation is on Chromebooks the setting LiquidGalaxyChromeBook Installation is enabled, if not the navigation tool won't work.
 
+## Create new content
+
+In order to create new content you must go to Administration Tools page as mentioned above. Then, click on MANAGE GAMES tab. After that, click on the '+' green button and choose 'Create a new game' option. A new window will appear were you will be able to fill the name of the game, what kind of game (Trivia, Millionaire or GeoFinder), a category (such as Economy, Geography... you can also create new categories by typing one that doesn't already exist) and a image for the game. After that, click on the 'CREATE' button and a new activity will appear. You can add and delete pages by pressing buttons on the right-top corner. Fill the gaps with the information asked. Make sure you don't miss empty any gap, or you won't be able to save the game. 
+
 ## Share content
 
 There are multiple ways of sharing content. 
