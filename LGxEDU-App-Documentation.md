@@ -1,4 +1,4 @@
-# Instructions
+# Documentation
 
 ## Configuration
 
@@ -17,5 +17,25 @@ In order to configure properly the application to make it work with a LiquidGala
 2. Write the Admin Password, the default is 'lg' (without '').
 3. Once you are in the Administration Tools page, go to Settings Page (button on the top-right corner).
 4. There you will find a bunch of settings. For LiquidGalaxy settings you will have to modify all the settings that start with KML-API with the correct values. Make sure that if you LiquidGalaxy installation is on Chromebooks the setting LiquidGalaxyChromeBook Installation is enabled, if not the navigation tool won't work.
+
+## Share content
+
+There are multiple ways of sharing content. 
+
+### Sharing content peer-to-peer
+
+If you want to share content to another app you can press the blue button with the share icon on the game in the MANAGE GAMES tab of Administration Tools page. There you will be able to choose how you want to share it (via Bluetooth, via Gmail, ...)
+
+### Sharing content to everyone
+
+If you want to share content to everybody, click the Drive Icon instead, it will upload the content to your drive account and it will add view permission to LiquidGalaxyLAB account. Once the content has been checked by LiquidGalaxy, it will be added to the public folder so everyone will be able to download it and add it to their app. 
+
+### Importing content
+
+If you want to import a file someone has sent you, you should click the green '+' button on the center-bottom of the MANAGE GAMES tab of Administration Tools page. Click on 'import game from your storage' option and then just search for the file.
+
+If you want to import a file from the LiquidGalaxyLAB repository you should follow the same process than before but click on 'Download a game from LiquidGalaxyLAB repository' and a browser will be displayed where you will find some uploaded games to the public shared folder. 
+
+## Use Google Assistant to play games with your voice
 
 
