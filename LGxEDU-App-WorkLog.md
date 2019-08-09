@@ -357,4 +357,5 @@ On FragmentEditQuestion, when you wanted to edit a POI you had to write all the 
 
 Added Millionaire Game. This game have a initial amount of points set to 1000. Players will have to distribute the points to the answers according to what they think it's the best choice. The puprose is to finish the game with the greatest quantity of points. For distributing the points there are VerticalSeekBars below each answer so players will have to drag up the bar to increase the number of points to the answer. 
 
+Added a way of choosing player names by voice on the multiplayer choose screen. (calling the url: /player/%name%).
 
