@@ -6,3 +6,4 @@
 
 ## 2.- [LGxEDU Android App](LGxEDU-App-Introduction)
 ### 2.1. [Work-Log](LGxEDU-App-WorkLog)
+### 2.2. [Documentation](LGxEDU-App-Documentation)
