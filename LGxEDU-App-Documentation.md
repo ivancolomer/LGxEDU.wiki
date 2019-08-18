@@ -11,7 +11,7 @@ In order to configure properly the application to make it work with a LiquidGala
 3. Once you are in the Administration Tools page, go to Settings Page (button on the top-right corner).
 4. There you will find a bunch of settings. For LiquidGalaxy settings you will have to modify all the settings that start with LiquidGalaxy (such as LiquidGalaxy SSH-USER) with the correct values. Make sure that if you LiquidGalaxy installation is on Chromebooks the setting LiquidGalaxyChromeBook Installation is enabled, if not the navigation tool won't work.
 
-### LiquidGalaxy API settings
+### LiquidGalaxy KML API settings
 
 1. Go to Administration Tools page (button on the top-right corner of the first screen).
 2. Write the Admin Password, the default is 'lg' (without '').
@@ -42,6 +42,10 @@ If you want to import a file from the LiquidGalaxyLAB repository you should foll
 
 ## Use Google Assistant to play games with your voice
 
-Not done yet...
+In order to use Google Assistant with this project you must install the following library into your master:
 
+[https://github.com/ivancolomer/Google-Assistant-API-for-liquid-Galaxy](https://github.com/ivancolomer/Google-Assistant-API-for-liquid-Galaxy)
+
+Follow the instructions there to install the API and run Ngrok. Once both are running, modify into your DialogFlow project the Fulfillment with the new Ngrok address. 
+You will also have to modify index.js from the Google Assistant API and change the const ANDROID_APP to the IP address of the Android device.
 
