@@ -55,3 +55,11 @@ In order to use Google Assistant with this project you must install the followin
 Follow the instructions there to install the API and run Ngrok. Once both are running, modify into your DialogFlow project the Fulfillment with the new Ngrok address. 
 You will also have to modify index.js from the Google Assistant API and change the const ANDROID_APP to the IP address of the Android device.
 
+## Games
+
+There are 4 different kind of games:
+
+* TRIVIA: a set of question are displayed one by one to the student with it's 4 possible answers. The student has to choose the right one in order to get a point.
+* TRIVIA (multiplayer): it's the same game, but instead of playing alone, more players can join and choose different answers. Who will get more points?
+* GEOFINDER: you have to find where is the building, country, ... whatever the question asks. In order to get the points the android application gets the exact position (lat, lon) where the student is and will calculate an score based on the distance between the correct location and the current location. Since the place to find can be big places, such as countries, or little ones, such as buildings, a parameter can be set (when creating the question) where you can put the area of the place (in km2).
+* MILLIONAIRE: have you ever seen the Who wants to be a millionaire TV show? This kind of game let students choose different answers simultanously by having the option of give points to multiple answers. In the next question, the student will only have the points assigned to the previous correct answer.
