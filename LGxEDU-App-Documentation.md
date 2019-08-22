@@ -1,5 +1,11 @@
 # Documentation
 
+## Installation
+
+You can now install the App to your tablet from Google Play!
+You can find it by searching Liquid Galaxy For Education in your search bar, or just pressing the following link:
+[https://play.google.com/store/apps/details?id=com.lglab.ivan.lgxeducontroller](https://play.google.com/store/apps/details?id=com.lglab.ivan.lgxeducontroller)
+
 ## Configuration
 
 In order to configure properly the application to make it work with a LiquidGalaxy installation follow this steps:
