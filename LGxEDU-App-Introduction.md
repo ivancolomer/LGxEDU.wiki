@@ -1,1 +1,3 @@
-It's still in development...
+This is an Android application for Tablets where students can play educational games interacting with the Liquid Galaxy. Furthermore, teachers can create and share new content in this application. Moreover, this Android Application has all the functionalities that [GSOC2016 Liquid Galaxy POIs Controller Project](https://github.com/navijo/Liquid-Galaxy-POIs-Controller/) has. This application can interact with Liquid Galaxy over Ubuntu's or over Chromebooks. There's a setting where you can choose which installation are you using. The link of how to install, configure and create new content in the Android Application can be found here: [https://github.com/ivancolomer/lgxedu/wiki/LGxEDU-App-Documentation](https://github.com/ivancolomer/lgxedu/wiki/LGxEDU-App-Documentation)
+
+The work-log during the GSOC 2019 can be found here: [Work-Log](LGxEDU-App-WorkLog)
